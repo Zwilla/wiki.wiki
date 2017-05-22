@@ -1,6 +1,6 @@
 **Install and compile on MAC**
 -----------------------------------------------------
-*just an example kow it can looks like
+*just an example how it can looks like
 -----------------------------------------------------
 
 
