@@ -1,4 +1,4 @@
-**oracle_answers_for_smith_crown**
+**Oracle answers for smith crown**
 
 The piece that still confuses us is the consensus process involving
 oracles--in particular, determining who is right between two
